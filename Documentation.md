@@ -37,7 +37,7 @@ All plant behavior is handled here.
 * DoSpecial() -> Does the plant's special ability if it has one (ex: Cherry Bomb explosion).
 * FindTargetAndFire(int theRow, PlantWeapon thePlantWeapon = PlantWeapon::WEAPON_PRIMARY) [returns bool] -> Tries to find a target and fire at it.
 
-### Plant Definition:
+### Plant Definition
 * mSeedType [SeedType] -> The type of plant.
 * mPlantImage [Image**] -> **(UNUSED IN FINAL GAME)**, Spritesheet of the plant, used during the betas.
 * mReanimationType [ReanimationType] -> The reanimation of the plant.
