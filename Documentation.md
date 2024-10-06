@@ -32,7 +32,7 @@ These are the functions that handle backgrounds and events related to them.
 All plant behavior is handled here.
 * PlantInitialize(int theGridX, int theGridY, SeedType theSeedType, SeedType theImitaterType) -> Sets the values to new plant.
 * FindTargetZombie(int theRow, PlantWeapon thePlantWeapon = PlantWeapon::WEAPON_PRIMARY) [returns Zombie*] -> Finds on the row a zombies that can be hit by the weapon.
-* Fire(Zombie* theTargetZombie, int theRow, PlantWeapon thePlantWeapon = PlantWeapon::WEAPON_PRIMARY) -> Shoots a projectile to a zombie's position (if catapult).
+* Fire(Zombie* theTargetZombie, int theRow, PlantWeapon thePlantWeapon = PlantWeapon::WEAPON_PRIMARY) -> Shoots a projectile to a zombie's position (if catapult or Cattail, else just shoots the projectile with no specific target).
 * Die() -> Kills the plant.
 * DoSpecial() -> Does the plant's special ability if it has one (ex: Cherry Bomb explosion).
 * FindTargetAndFire(int theRow, PlantWeapon thePlantWeapon = PlantWeapon::WEAPON_PRIMARY) [returns bool] -> Tries to find a target and fire at it.
