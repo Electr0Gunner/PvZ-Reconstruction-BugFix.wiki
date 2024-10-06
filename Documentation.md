@@ -39,11 +39,27 @@ All plant behavior is handled here.
 
 ### Plant Definition
 * mSeedType [SeedType] -> The type of plant.
-* mPlantImage [Image**] -> **(UNUSED IN FINAL GAME)**, Spritesheet of the plant, used during the betas.
+* mPlantImage [Image**] **(UNUSED IN FINAL GAME)**, Spritesheet of the plant, used during the betas.
 * mReanimationType [ReanimationType] -> The reanimation of the plant.
-* mPacketIndex [int] -> **(UNUSED IN FINAL GAME)** -> used to find the sprite of the seedpacket during the betas.
+* mPacketIndex [int] **(UNUSED IN FINAL GAME)** -> used to find the sprite of the seedpacket during the betas.
 * mSeedCost [int] -> Cost of the plant in sun.
 * mRefreshTime [int] -> Time until it refreshes the packet **(IN FRAMES)**
 * mSubClass [PlantSubClass] -> Type of plant, shooter or normal.
 * mLaunchRate [int] -> Time between shooting/producing sun.
 * mPlantName [const SexyChar*] -> Name of the plant.
+
+## Zombie
+All zombie behavior is handled here.
+* ZombieInitialize(int theRow, ZombieType theType, bool theVariant, Zombie* theParentZombie, int theFromWave) -> Sets the values to a new zombie.
+* EatZombie(Zombie* theZombie) -> Eats/damages the zombie.
+* EatPlant(Plant* thePlant) -> Eats/damages the plant.
+* TakeDamage(int theDamage, unsigned int theDamageFlags) -> Takes damage, and takes in account damage flags like Freeze, Spike, bypassing armor.
+
+### Zombie Definition
+* mZombieType [ZombieType] -> The type of zombie.
+* mReanimationType [ReanimationType] -> The reanimation of the zombie.
+* mZombieValue[int] -> Value used to pick the zombie in a wave or spawn from grave/pool.
+* mStartingLevel[int] -> The level it first appears in.
+* mPickWeight[int] -> Value used to spawn the zombie.
+* mFirstAllowedWave[int] -> First wave it can spawn in.
+* mZombieName [const SexyChar*] -> Name of the zombie.
